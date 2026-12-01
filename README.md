@@ -12,6 +12,12 @@ I modelled 2 years of sales (18,000 orders, 36,000+ order lines, 8 stores) as a 
 |---|---|---|---|---|
 | PKR 365.9M | PKR 129.2M | 35.3% | 18,000 | PKR 20,328 |
 
+## 📊 Power BI dashboard
+
+![Power BI dashboard](powerbi/retail_dashboard.png)
+
+A self-serve Power BI report built on the SQL `v_sales` fact view. It has KPI cards, a 24-month revenue trend, revenue by store and by category, and a city slicer. The `.pbix` file, DAX measures and notes are in [`powerbi/`](powerbi/).
+
 ## Business questions and findings
 
 | # | Question | SQL techniques | Finding |
@@ -62,6 +68,7 @@ FROM monthly;
 │   └── 02_analysis_queries.sql  # 8 business questions
 ├── results/       # query outputs (CSV)
 ├── images/        # charts
+├── powerbi/       # Power BI dashboard (.pbix), dataset, DAX, screenshot
 └── src/
     ├── generate_data.py   # builds the dataset
     └── run_analysis.py    # loads SQLite, runs queries, draws charts
@@ -79,7 +86,7 @@ The queries are standard SQL, so they port to PostgreSQL or SQL Server with only
 
 ## Tools
 
-SQL (SQLite) · Python · pandas · Matplotlib
+SQL (SQLite) · Python · pandas · Matplotlib · Power BI (DAX)
 
 ---
 👤 **Urwah Altaf**, Data Analyst · [LinkedIn](https://www.linkedin.com/in/urwah-altaf)
